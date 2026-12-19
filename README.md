@@ -10,7 +10,7 @@ Browser stealth game built for the make.fun bounty
 `best-stealth-game-20261216-1200` (closes 19 Dec 2026, 19:00 WIB).
 
 ## Play
-Open `index.html` in any browser. No build step, no dependencies — one file.
+Open `game/index.html` in any browser. No build step, no dependencies — one file.
 
 ## How to play
 - **Move:** WASD / Arrow keys / touch joystick (mobile)
