@@ -22,3 +22,15 @@ Open `index.html` in any browser. No build step, no dependencies — one file.
   The red alert bar fills while you are seen; full bar (or touching a
   guard) means caught.
 - **R** restart level · **M** mute
+
+## Features
+- 3 hand-designed levels, escalating guard count/speed (3 → 4 → 5 guards)
+- Guard AI: waypoint patrols, look-around pauses, raycast vision cones
+  occluded by walls, distance/sneak-scaled detection meter
+- Locked extraction until all intel is collected
+- Score system (intel + time bonus), HUD, alert bar, particles
+- WebAudio sound effects (pickup, alarm, win/lose, footsteps), no assets
+- Mobile friendly: virtual joystick + sneak button, responsive canvas
+
+## License
+MIT
